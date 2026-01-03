@@ -5,6 +5,7 @@ import { NetworkHealthRadar } from '@/components/dashboard/network-health-radar'
 import { DeviceDistributionChart } from '@/components/dashboard/device-distribution-chart';
 import { AlertsPanel } from '@/components/dashboard/alerts-panel';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { ClientOnly } from '@/components/ui/client-only';
 
 export default function DashboardPage() {
   return (
@@ -36,7 +37,9 @@ export default function DashboardPage() {
             <CardTitle>Network Scan</CardTitle>
           </CardHeader>
           <CardContent className="h-[300px] flex items-center justify-center">
-            <ScanProgressBar />
+            <ClientOnly>
+              <ScanProgressBar />
+            </ClientOnly>
           </CardContent>
         </Card>
         <div className="lg:col-span-3">
