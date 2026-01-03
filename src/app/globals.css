@@ -41,36 +41,36 @@
   .dark {
     --background: 0 0% 0%;
     --foreground: 120 100% 90%;
-    --card: 240 6% 10%;
+    --card: 0 0% 8%;
     --card-foreground: 120 100% 90%;
-    --popover: 240 6% 10%;
+    --popover: 0 0% 8%;
     --popover-foreground: 120 100% 90%;
-    --primary: 175 100% 50%;
+    --primary: 120 100% 50%;
     --primary-foreground: 0 0% 0%;
-    --secondary: 240 5% 15%;
+    --secondary: 0 0% 15%;
     --secondary-foreground: 120 100% 90%;
-    --muted: 240 5% 15%;
+    --muted: 0 0% 15%;
     --muted-foreground: 120 100% 70%;
-    --accent: 175 100% 40%;
+    --accent: 120 100% 40%;
     --accent-foreground: 0 0% 0%;
     --destructive: 0 100% 50%;
     --destructive-foreground: 0 0% 0%;
-    --border: 175 100% 20%;
-    --input: 175 100% 20%;
-    --ring: 175 100% 50%;
-    --chart-1: 175 100% 50%;
-    --chart-2: 210 100% 50%;
+    --border: 120 100% 20%;
+    --input: 120 100% 15%;
+    --ring: 120 100% 50%;
+    --chart-1: 120 100% 50%;
+    --chart-2: 180 100% 50%;
     --chart-3: 0 100% 50%;
     --chart-4: 60 100% 50%;
     --chart-5: 280 100% 60%;
-    --sidebar-background: 240 6% 7%;
+    --sidebar-background: 0 0% 5%;
     --sidebar-foreground: 120 100% 90%;
-    --sidebar-primary: 175 100% 50%;
+    --sidebar-primary: 120 100% 50%;
     --sidebar-primary-foreground: 0 0% 0%;
-    --sidebar-accent: 240 5% 15%;
+    --sidebar-accent: 0 0% 15%;
     --sidebar-accent-foreground: 120 100% 90%;
-    --sidebar-border: 175 100% 15%;
-    --sidebar-ring: 175 100% 50%;
+    --sidebar-border: 120 100% 15%;
+    --sidebar-ring: 120 100% 50%;
   }
 }
 
@@ -85,6 +85,6 @@
 
 @layer utilities {
   .frost-glass {
-    @apply bg-card/60 backdrop-blur-lg border border-white/10;
+    @apply bg-card/60 backdrop-blur-lg border border-primary/20 shadow-[0_0_15px_rgba(0,255,0,0.2)];
   }
 }
