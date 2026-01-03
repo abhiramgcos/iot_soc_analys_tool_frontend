@@ -4,9 +4,9 @@ import { cn } from '@/lib/utils';
 import { formatDistanceToNow } from 'date-fns';
 
 const severityClasses = {
-  Critical: 'border-destructive/50 bg-destructive/10 text-destructive',
-  Warning: 'border-orange-400/50 bg-orange-400/10 text-orange-400',
-  Info: 'border-primary/50 bg-primary/10 text-primary',
+  Critical: 'text-destructive',
+  Warning: 'text-orange-400',
+  Info: 'text-accent-foreground',
 };
 
 export function AlertsPanel() {
@@ -25,7 +25,7 @@ export function AlertsPanel() {
                    {
                       'bg-destructive': alert.severity === 'Critical',
                       'bg-orange-400': alert.severity === 'Warning',
-                      'bg-primary': alert.severity === 'Info',
+                      'bg-accent': alert.severity === 'Info',
                    }
                 )}
               />
